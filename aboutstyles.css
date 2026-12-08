@@ -1,0 +1,9 @@
+body {
+    font-family: Consolas, sans-serif;
+    background: linear-gradient(135deg, #18004c, #004142);
+    color: aliceblue;
+}
+
+a {
+    color: burlywood;
+}

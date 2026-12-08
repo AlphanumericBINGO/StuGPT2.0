@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="favicon.png">
+
+    <link rel="stylesheet" href="styles.css">
+
+    <title>StuGPT 4.0</title>
+</head>
+
+<body>
+
+    <div class="chatbox">
+        <div class="header">Stu: your personal chatbot</div>
+
+        <div class="messages" id="messages">
+            <div class="message bot">
+                Hello! I am StuGPT (version 4.0!), your personal assistant. You can ask me anything!
+                <a href="about.html">Learn more about me!</a>
+            </div>
+        </div>
+
+        <div class="input-area">
+            <input type="text" id="prompt" placeholder="Type your prompt...">
+            <button onclick="sendMessage()">Send</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

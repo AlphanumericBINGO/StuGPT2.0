@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Stats</title>
+    <link rel="icon" href="{{ url_for('static', filename='assets/images/favicon.ico') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/statsstyles.css') }}">
+</head>
+<body>
+    <h1>Stats</h1>
+    <p>Messages Sent: <span id="messageCount">0</span></p>
+    <p>Rickrolls: <span id="rickroll">0</span></p>
+    <p> Rare Responses: <span id="rareResponse">0</span></p>
+    <p>Ultra-Rare Responses: <span id="ultraResponse">0</span></p>
+    <p>Ducks Summoned: <span id="duckCount">0</span></p>
+    <p>Potatoes Summoned: <span id="potatoCount">0</span></p>
+    <p id="warning">NOTE: Stats are saved locally in your browser. Do not clear your browser data to preserve your stats.</p>
+    <a href="/">← Back to Stu-GPT</a>
+</body>
+<script src="{{ url_for('static', filename='scripts/stats.js') }}"></script>
+</html>

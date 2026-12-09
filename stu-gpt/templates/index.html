@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="{{ url_for('static', filename='assets/images/favicon.ico') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+
+    <title>StuGPT</title>
+</head>
+
+<body>
+
+    <div class="chatbox">
+        <div class="header">Stu: your personal chatbot</div>
+
+        <div class="messages" id="messages">
+            <div class="message bot">
+                Hello! I am StuGPT (version 2.0.3!), your personal assistant. You can ask me anything!
+                <br />
+                <a href="/about">Learn more about me!</a>
+                <br />
+                <a href="/stats">View Your Stats!</a>
+            </div>
+        </div>
+
+        <div class="input-area">
+            <input type="text" id="prompt" placeholder="Type your prompt...">
+            <button onclick="sendMessage()">Send</button>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='scripts/script.js') }}"></script>
+
+</body>
+
+</html>
